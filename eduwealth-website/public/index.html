@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduWealth – Learn, Earn, Grow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>body {
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #93b9eb;
+    color: #222;
+}
+header {
+    background: linear-gradient(90deg, #0e28b8 60%, #40916c 100%);
+    color: #d38686;
+    padding: 2em 0 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(228, 214, 224, 0.872);
+}
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+    letter-spacing: 1px;
+}
+nav {
+    margin-bottom: 1em;
+}
+nav a {
+    color: #fff;
+    margin: 0 1.2em;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1em;
+    transition: color 0.2s;
+}
+nav a:hover {
+    color: #b7e4c7;
+}
+main {
+    max-width: 1000px;
+    margin: 2em auto;
+    background: #e0c9c9;
+    padding: 2.5em 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+}
+h2 {
+    color: #1b4332;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+h3 {
+    color: #dc3636;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+section {
+    margin-bottom: 2.5em;
+}
+ul {
+    padding-left: 1.5em;
+    margin-bottom: 1em;
+}
+li {
+    margin-bottom: 0.5em;
+}
+form {
+    margin-bottom: 1.5em;
+    background: #e9f5db;
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(44, 62, 80, 0.05);
+}
+input, textarea, select, button {
+    font-size: 1em;
+    margin: 0.5em 0;
+    padding: 0.7em;
+    border-radius: 6px;
+    border: 1px solid #b7e4c7;
+    width: 100%;
+    box-sizing: border-box;
+}
+button {
+    background: #40916c;
+    color: #fff;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #1b4332;
+}
+#flashcards, #savedFlashcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-top: 1em;
+}
+.flashcard {
+    background: #c3e79a;
+    border: 1px solid #b7e4c7;
+    border-radius: 10px;
+    width: 220px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    perspective: 600px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+}
+.flashcard.flipped {
+    transform: rotateY(180deg);
+    background: #b7e4c7;
+}
+.flashcard-content {
+    padding: 1em;
+    text-align: center;
+    font-size: 1.1em;
+    color: #222;
+}
+.course, .market-item {
+    background: #b7e1af;
+    border: 1px solid #b7e4c7;
+    border-radius: 8px;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 1px 4px rgba(44, 62, 80, 0.05);
+}
+.course strong, .market-item strong {
+    color: #1b4332;
+    font-size: 1.1em;
+}
+#userStatus {
+    margin-top: 1em;
+    font-weight: 700;
+    color: #40916c;
+}
+footer {
+    text-align: center;
+    padding: 1.5em 0;
+    background: linear-gradient(90deg, #d21c25 60%, #e02020 100%);
+    color: #fff;
+    margin-top: 2em;
+    border-radius: 0 0 12px 12px;
+    font-size: 1.1em;
+    box-shadow: 0 -2px 8px rgba(230, 155, 220, 0.832);
+}
+@media (max-width: 700px) {
+    main {
+        padding: 1em;
+    }
+    .flashcard, .course, .market-item {
+        width: 100%;
+        min-width: 0;
+    }
+    header h1 {
+        font-size: 1.5em;
+    }
+}</style>
+<body>
+    <header>
+        <h1>EduWealth Learn, Earn, Grow</h1>
+        <nav>
+            <a href="#vision">Vision & Mission</a>
+            <a href="#pillars">Core Pillars</a>
+            <a href="#studybuddy">AI Study Buddy</a>
+            <a href="#courses">Courses</a>
+            <a href="#marketplace">Marketplace</a>
+            <a href="#hubs">Community Hubs</a>
+            <a href="#login">Login/Register</a>
+        </nav>
+    </header>
+    <main>
+        <section id="vision">
+            <h2>Vision</h2>
+            <p>To make quality education accessible while turning learning into a source of wealth creation.</p>
+            <h2>Mission</h2>
+            <p>Empower students, teachers, and communities with digital learning, vocational skills, and monetization opportunities that uplift education and the economy.</p>
+        </section>
+        <section id="pillars">
+            <h2>Core Pillars of EduWealth</h2>
+            <h3>Learn</h3>
+            <ul>
+                <li>Academic Courses: WAEC/NECO, JAMB, tertiary</li>
+                <li>Skills: Digital literacy, coding, graphics, marketing, tailoring, carpentry, agriculture</li>
+                <li>Life Skills: Financial literacy, business management, leadership</li>
+                <li>Certifications: Affordable digital certificates</li>
+            </ul>
+            <h3>Earn</h3>
+            <ul>
+                <li>Teachers: Upload courses, earn commission</li>
+                <li>Students: Marketplace for products/services, affiliate program, freelance gigs</li>
+                <li>Communities: Franchise EduWealth hubs</li>
+            </ul>
+            <h3>Grow</h3>
+            <ul>
+                <li>Partnerships: Schools, NGOs, governments</li>
+                <li>Technology: Mobile app, offline access</li>
+                <li>Community Hubs: Solar-powered centers</li>
+                <li>Scholarships: Corporate sponsors</li>
+            </ul>
+        </section>
+        <section id="studybuddy">
+            <h2>AI Study Buddy Flashcard Generator</h2>
+            <p>Paste your study notes below and generate 5 quiz questions as interactive flashcards!</p>
+            <textarea id="notes" rows="6" cols="60" placeholder="Paste your study notes here..."></textarea><br>
+            <button id="generate">Generate Flashcards</button>
+            <div id="flashcards"></div>
+            <h3>Your Saved Flashcards</h3>
+            <button id="loadFlashcards">Load My Flashcards</button>
+            <div id="savedFlashcards"></div>
+        </section>
+        <section id="courses">
+            <h2>Courses</h2>
+            <form id="courseForm">
+                <input type="text" id="courseTitle" placeholder="Course Title" required>
+                <textarea id="courseDesc" placeholder="Course Description" required></textarea>
+                <input type="number" id="coursePrice" placeholder="Price" required>
+                <button type="submit">Upload Course</button>
+            </form>
+            <h3>Available Courses</h3>
+            <div id="courseList"></div>
+        </section>
+        <section id="marketplace">
+            <h2>Marketplace</h2>
+            <form id="marketForm">
+                <input type="text" id="productName" placeholder="Product/Service Name" required>
+                <textarea id="productDesc" placeholder="Description" required></textarea>
+                <input type="number" id="productPrice" placeholder="Price" required>
+                <button type="submit">Upload to Marketplace</button>
+            </form>
+            <h3>Marketplace Listings</h3>
+            <div id="marketList"></div>
+        </section>
+        <section id="hubs">
+            <h2>Community Hubs & Partnerships</h2>
+            <div id="infoHubs"></div>
+            <div id="infoPartnerships"></div>
+            <div id="infoScholarships"></div>
+        </section>
+        <section id="login">
+            <h2>Login / Register</h2>
+            <form id="registerForm">
+                <input type="text" id="regUsername" placeholder="Username" required>
+                <input type="password" id="regPassword" placeholder="Password" required>
+                <input type="email" id="regEmail" placeholder="Email">
+                <select id="regRole">
+                    <option value="student">Student</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="community_leader">Community Leader</option>
+                </select>
+                <button type="submit">Register</button>
+            </form>
+            <form id="loginForm">
+                <input type="text" id="loginUsername" placeholder="Username" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <div id="userStatus"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 EduWealth. SDG Quality Education for Africa.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
